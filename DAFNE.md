@@ -31,4 +31,4 @@ Literature search and analysis.
 | When | Do |
 |---|---|
 | A transcript of my spoken Spanish needs turning into cards | Follow `parents/language/transcript-triage.md`. It reads `parents/language/intake-channels.md`, `./focus_area.md` and the gap ledger in this grove's **private layer** (the orientation line names the path), proposes a numbered shortlist, and hands the accepted ones to `/pipe:add-cards-to-grove` in card format. Never feed a raw transcript to that pipeline directly — and never copy transcript or ledger content into a tracked file. |
-| I hand over curated phrases or sentences from a book | Straight to `/pipe:add-cards-to-grove` — that is the input contract it already has. |
+| I hand over lines from books | Follow `parents/language/reading-triage.md` first, then `/pipe:add-cards-to-grove`. |

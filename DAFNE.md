@@ -21,6 +21,7 @@ Literature search and analysis.
 | `./rioplatense-anki.md` | Main deck context: card types, generation rules, tagging taxonomy. Compiled via DAFNE before card generation. |
 | `./focus_area.md` | Rioplatense dialect criteria (voseo, Argentine vocabulary). Injected into card generation and used as the sole extraction context for youtube-extract. |
 | `./deck_quality_bootstrapping/` | deck quality & efficiency analysis at a certain snapshot |
+| `./method_comparison/duolingo-vs-grove.md` | Whole-approach comparison against Duolingo (2026-11-19): Four Strands time split, 11-category weighted scorecard, gaps (listening, fluency development, feedback, no outcome benchmark), recommendations |
 | `./reading-log/context.md` | Reading-log area — mem-bank for reading session history. Curating literature, discussing about reading journey |
 | `./parents/` | Inherited base nodes (`language` → `deck`), spliced into the deck spec via `#include`. Method and pedagogy research live here — see `parents/language/DAFNE.md` |
 | `./files/` | Media files (PDFs, etc.) referenced by cards or resources. |
